@@ -1,4 +1,4 @@
-// three most common ids
+// three least common ids
 // topic: array, hash table, bucket sort
 
 package main
